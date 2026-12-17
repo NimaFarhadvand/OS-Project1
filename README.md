@@ -8,7 +8,7 @@ A C++17 project that runs one file-copy program on three operating system archit
 
 Complete the parts marked `// TODO` and `// YOUR CODE HERE` in `starter_kit/`. Do not change the OSApi interface, the user program, or the tests.
 
-## Build and run
+## Build and run:
 
 ```sh
 cd starter_kit
